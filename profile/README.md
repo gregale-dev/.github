@@ -40,6 +40,14 @@ or runaway bot loops cannot surprise your bill.
 | [fastapi-postgres-jobs](https://github.com/gregale-dev/fastapi-postgres-jobs) | FastAPI HTTP service + async background jobs + managed Postgres starter |
 | [benchmarks](https://github.com/gregale-dev/benchmarks) | Reproducible benchmark datasets, fixtures and verification scripts |
 
+### Bots That Scale to Zero
+| Repository | What it is |
+|---|---|
+| [discord-bot-interactions](https://github.com/gregale-dev/discord-bot-interactions) | Discord slash-command bot on an Interactions Endpoint URL, with Ed25519 signature checks and no dependencies |
+| [telegram-bot-webhook](https://github.com/gregale-dev/telegram-bot-webhook) | Telegram bot on webhooks with FastAPI: checks the secret header and replies without the bot token |
+| [slack-bolt-http](https://github.com/gregale-dev/slack-bolt-http) | Slack app built with Bolt in HTTP mode: signed requests, slash commands and events |
+| [whatsapp-cloud-api-webhook](https://github.com/gregale-dev/whatsapp-cloud-api-webhook) | WhatsApp bot on Meta's Cloud API with FastAPI: webhook verification, signature checks, replies by phone number or username |
+
 ### Community & SDKs
 | Repository | What it is |
 |---|---|
